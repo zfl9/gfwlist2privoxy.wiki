@@ -197,7 +197,7 @@ Enjoy it!
 }
 ```
 
-**Nginx 配置**
+**Nginx 配置**<br>
 注意将 `www.example.com` 替换为对应的域名，然后随便下载个网页模板放到网站根目录。
 ```nginx
 server {
@@ -228,7 +228,7 @@ server {
 }
 ```
 
-**Nginx 配置**
+**Nginx 配置**<br>
 注意将 `www.example.com` 替换为对应的域名，然后随便下载个网页模板放到网站根目录，准备好该域名的 SSL 证书放到 /etc/nginx/ssl 目录下。
 ```nginx
 server {
