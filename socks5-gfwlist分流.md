@@ -98,7 +98,7 @@ systemctl -l status privoxy.service
 - `http_proxy`和`https_proxy`环境变量：非强制性的环境变量，部分软件可能不遵守；
 - proxychains-ng 的`LD_PRELOAD`环境变量：强制性的环境变量，用来实现动态库替换。
 
-> 当然最彻底的还是利用 iptables 规则，有兴趣请戳 [linux 透明代理](https://github.com/zfl9/ss-tproxy)。
+> 当然最彻底的还是利用 iptables 规则进行透明代理，有兴趣的请戳 [linux 透明代理](https://github.com/zfl9/ss-tproxy)。
 
 http_proxy 方式：
 ```bash
